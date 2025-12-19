@@ -18,6 +18,8 @@ The screenshot above shows:
 * 🧠 **Real-time LLM response generation**
 
 ---
+<img width="1919" height="1070" alt="Screenshot 2025-12-15 123002" src="https://github.com/user-attachments/assets/4c9bb61f-c0cf-46ea-94b6-cf7846789249" />
+<img width="1919" height="1079" alt="Screenshot 2025-12-15 123130" src="https://github.com/user-attachments/assets/c069cd95-d5f9-4165-ab13-aa123a7f43c4" />
 
 ## 🚀 Key Features
 
