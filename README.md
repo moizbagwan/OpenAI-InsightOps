@@ -71,9 +71,6 @@ The screenshot above shows:
 * Interview-ready AI project
 * Understanding model behavior step-by-step
 
-![1765782561273](image/readme/1765782561273.png)
-
-![1765782532218](image/readme/1765782532218.png)
 
 ## 🎯 Why This Project Matters
 
